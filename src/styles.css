@@ -295,3 +295,17 @@ dialog[open] { animation: none; }
 @keyframes appear { from { opacity: 0; } }
 
 @media (prefers-reduced-motion: reduce) { .skills li:hover { translate: none; } .skills li:hover svg { scale: none; } }
+
+
+/* Certifications: follows the existing graphite, brass and editorial styling. */
+.certs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 1.5rem; }
+.cert { min-width: 0; }
+.cert-shot { cursor: zoom-in; }
+.cert-shot img { width: 100%; aspect-ratio: 1.42; object-fit: contain; background: #111; filter: none; transition: transform .35s ease; }
+.cert-shot:hover img, .cert-shot:focus-visible img { transform: scale(1.015); }
+.cert-text { padding-top: 1rem; }
+.cert-text h3 { font-size: 1.35rem; margin-bottom: .35rem; }
+.cert-text > p { margin-top: .2rem; }
+.cert-dialog { padding: 0; overflow: auto; }
+.cert-full { width: 100%; max-height: 58vh; object-fit: contain; margin: 1.25rem 0; background: #101011; }
+@media (max-width: 700px) { .certs { grid-template-columns: minmax(0, 1fr); gap: 2rem; } }

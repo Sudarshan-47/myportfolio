@@ -17,7 +17,7 @@ export const links = [
   { label: 'HackerRank', href: 'https://www.hackerrank.com/profile/sudarshanpesing1' },
 ];
 
-export const nav = ['Home', 'About', 'Work', 'Skills', 'Experience', 'Contact'];
+export const nav = ['Home', 'About', 'Work', 'Skills', 'Experience', 'Certifications', 'Contact'];
 
 export const about = [
   "I'm Sudarshan Pesingi, a final-year B.Tech student specializing in Artificial Intelligence and Machine Learning at BVCITS.",
@@ -206,4 +206,17 @@ export const certifications = [
   ['Problem Solving', 'HackerRank'],
   ['Cloud Computing, score 64', 'NPTEL'],
   ['Facial Recognition badge', 'Microsoft'],
+];
+
+// Original certificate files included in public/assets/certificates/.
+export const certificates = [
+  { title: 'Deep Learning / NLP / Artificial Intelligence Internship', issuer: 'ExcelR Edtech Pvt. Ltd. · APSCHE', date: '11 May – 11 July 2026 · Presented 15 July 2026', image: '/assets/certificates/excelr-dl-nlp-ai.webp', pdf: '/assets/certificates/excelr-dl-nlp-ai.pdf' },
+  { title: 'ServiceNow Certified Application Developer (CAD)', issuer: 'ServiceNow', date: '3 June 2026', image: '/assets/certificates/servicenow-cad.webp', pdf: '/assets/certificates/servicenow-cad.pdf' },
+  { title: 'ServiceNow Virtual Internship Program', issuer: 'ServiceNow · SmartBridge · AICTE', date: '19 May 2026', image: '/assets/certificates/servicenow-virtual-internship.webp', pdf: '/assets/certificates/servicenow-virtual-internship.pdf' },
+  { title: 'Data Analytics', issuer: 'Talent Shine India Pvt. Ltd. · APSCHE', date: '14 April 2026', image: '/assets/certificates/talentshine-data-analytics.webp', pdf: '/assets/certificates/talentshine-data-analytics.pdf' },
+  { title: 'HackMelaa 2026 – Centralised Hackathon', issuer: 'FEBE', date: '2026', image: '/assets/certificates/hackmelaa-2026.webp', pdf: '/assets/certificates/hackmelaa-2026.pdf' },
+  { title: 'Agentforce Specialist', issuer: 'Salesforce', date: '29 December 2025', image: '/assets/certificates/salesforce-agentforce-specialist.webp', pdf: '/assets/certificates/salesforce-agentforce-specialist.pdf' },
+  { title: 'Cloud Computing (12-week course)', issuer: 'NPTEL · IIT Kharagpur', date: 'July – October 2025 · Score: 64', image: '/assets/certificates/nptel-cloud-computing.webp', pdf: '/assets/certificates/nptel-cloud-computing.pdf' },
+  { title: 'Machine Learning with Python', issuer: 'Talent Shine India Pvt. Ltd.', date: '1 July 2025', image: '/assets/certificates/talentshine-ml-python.webp', pdf: '/assets/certificates/talentshine-ml-python.pdf' },
+  { title: 'Cyber Security Internship Completion', issuer: 'Supraja Technologies', date: '1 May – 1 July 2025', image: '/assets/certificates/supraja-cyber-security-internship.webp', pdf: '/assets/certificates/supraja-cyber-security-internship.pdf' },
 ];

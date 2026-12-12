@@ -3,7 +3,7 @@ import { LuMenu, LuX } from 'react-icons/lu';
 import { nav, profile } from '../data/portfolio.js';
 
 // Sections without their own nav link light up the closest one.
-const sections = { home: 'Home', about: 'About', work: 'Work', skills: 'Skills', experience: 'Experience', education: 'Experience', achievements: 'Experience', contact: 'Contact' };
+const sections = { home: 'Home', about: 'About', work: 'Work', skills: 'Skills', experience: 'Experience', education: 'Experience', achievements: 'Experience', certifications: 'Certifications', contact: 'Contact' };
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);

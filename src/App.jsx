@@ -9,6 +9,7 @@ import Skills from './components/Skills.jsx';
 import Experience from './components/Experience.jsx';
 import Education from './components/Education.jsx';
 import Achievements from './components/Achievements.jsx';
+import Certifications from './components/Certifications.jsx';
 import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
 
@@ -38,7 +39,7 @@ export default function App() {
       <Effects />
       <Navbar />
       <main id="main">
-        <Hero /><About /><Projects /><Skills /><Experience /><Education /><Achievements /><Contact />
+        <Hero /><About /><Projects /><Skills /><Experience /><Education /><Achievements /><Certifications /><Contact />
       </main>
       <Footer />
     </>
